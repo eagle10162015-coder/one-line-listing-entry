@@ -5,14 +5,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry. The sealed judge brief scores an App Store description for a mobile app,
-// so this is one: benefit-first opening, concrete features, a fresh anti-guilt angle,
-// and a close that invites the download. Well under the gate's 500-character cap.
+// The entry: one App Store description for a mobile app, per the sealed judge brief.
+// Themed to the bounty (an app that writes your excuse when you're running late),
+// benefit-first, concrete, scannable, fresh, and closing on the download.
 const ENTRY_TEXT =
-  "Driftlock seals your phone into a focus box. Flip the switch: it mutes every ping, " +
-  "dims your most-open apps, and holds one honest countdown until the block ends — then shows " +
-  "the calm total you truly concentrated for. No streaks, no feed, no guilt. " +
-  "Win back an hour of real attention tonight.";
+  "Oopssy writes the excuse you're too late to think of. Tell it you're running behind and it " +
+  "hands back one clean, believable line for your boss — specific enough to land, short enough " +
+  "to text. It remembers which alibis your boss has already bought and retires the tired ones, so " +
+  "you're never caught out repeating yourself. Download Oopssy and stop sending weak excuses.";
 
 function main(): void {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
